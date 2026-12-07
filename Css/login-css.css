@@ -1,0 +1,982 @@
+* {
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Zain";
+  src: url("./fonts/Zain/Zain-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Zain";
+  src: url("./fonts/Zain/Zain-Regular.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+body {
+  font-family: "Zain", sans-serif;
+}
+
+.login-screen {
+  overflow-x: hidden;
+}
+.login-screen {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  background: #fff;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: rgb(255, 255, 255);
+}
+.login-intro {
+  background: radial-gradient(circle at 90% 10%, #785c95, #513968 53%, #312440);
+  background-image: radial-gradient(
+    circle at 90% 10%,
+    rgb(120, 92, 149),
+    rgb(81, 57, 104) 53%,
+    rgb(49, 36, 64)
+  );
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: initial;
+}
+.login-intro {
+  background: linear-gradient(140deg, #39234f, #59436f);
+  background-image: linear-gradient(140deg, rgb(57, 35, 79), rgb(89, 67, 111));
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: initial;
+  padding: 55px min(8vw, 100px);
+  padding-top: 55px;
+  padding-right: min(8vw, 100px);
+  padding-bottom: 55px;
+  padding-left: min(8vw, 100px);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+
+section {
+  display: block;
+  unicode-bidi: isolate;
+}
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  row-gap: 12px;
+  column-gap: 12px;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  text-decoration-line: none;
+  text-decoration-thickness: initial;
+  text-decoration-style: initial;
+  text-decoration-color: initial;
+}
+.login-brand img {
+  width: 198px;
+  height: 72px;
+  object-fit: contain;
+  padding: 8px;
+  padding-top: 8px;
+  padding-right: 8px;
+  padding-bottom: 8px;
+  padding-left: 8px;
+  background: #fff;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: rgb(255, 255, 255);
+  border-radius: 15px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+  border-bottom-left-radius: 15px;
+}
+
+.login-intro-content {
+  position: relative;
+  z-index: 2;
+}
+
+.login-mark {
+  width: 100px;
+  height: 5px;
+  background: #ddac77;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: rgb(221, 172, 119);
+  border-radius: 5px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-bottom-left-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.login-intro h1 {
+  font-size: clamp(36px, 4vw, 61px);
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+h1 {
+  font-weight: 900;
+}
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+.login-intro p {
+  font-size: 21px;
+  opacity: 0.81;
+  max-width: 440px;
+}
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+p {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  unicode-bidi: isolate;
+}
+.login-benefits {
+  display: flex;
+  gap: 12px;
+  row-gap: 12px;
+  column-gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 36px;
+}
+.login-benefits span {
+  border: 1px solid #ffffff43;
+  border-top-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+  border-top-style: solid;
+  border-right-style: solid;
+  border-bottom-style: solid;
+  border-left-style: solid;
+  border-top-color: rgba(255, 255, 255, 0.263);
+  border-right-color: rgba(255, 255, 255, 0.263);
+  border-bottom-color: rgba(255, 255, 255, 0.263);
+  border-left-color: rgba(255, 255, 255, 0.263);
+  border-image-source: none;
+  border-image-slice: 100%;
+  border-image-width: 1;
+  border-image-outset: 0;
+  border-image-repeat: stretch;
+  border-radius: 20px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  padding: 5px 14px;
+  padding-top: 5px;
+  padding-right: 14px;
+  padding-bottom: 5px;
+  padding-left: 14px;
+  font-size: 14px;
+}
+.login-intro:after {
+  border-color: #ffffff1c;
+  border-top-color: rgba(255, 255, 255, 0.11);
+  border-right-color: rgba(255, 255, 255, 0.11);
+  border-bottom-color: rgba(255, 255, 255, 0.11);
+  border-left-color: rgba(255, 255, 255, 0.11);
+}
+.login-intro:after {
+  content: "";
+  position: absolute;
+  bottom: -190px;
+  left: -150px;
+  width: 530px;
+  height: 530px;
+  border: 1px solid #ffffff35;
+  border-top-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+  border-top-style: solid;
+  border-right-style: solid;
+  border-bottom-style: solid;
+  border-left-style: solid;
+  border-top-color: rgba(255, 255, 255, 0.208);
+  border-right-color: rgba(255, 255, 255, 0.208);
+  border-bottom-color: rgba(255, 255, 255, 0.208);
+  border-left-color: rgba(255, 255, 255, 0.208);
+  border-image-source: none;
+  border-image-slice: 100%;
+  border-image-width: 1;
+  border-image-outset: 0;
+  border-image-repeat: stretch;
+  border-radius: 50%;
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+  border-bottom-right-radius: 50%;
+  border-bottom-left-radius: 50%;
+}
+
+.login-form-wrap {
+  display: grid;
+  place-items: center;
+  align-items: center;
+  justify-items: center;
+  padding: 40px 8vw;
+  padding-top: 40px;
+  padding-right: 8vw;
+  padding-bottom: 40px;
+  padding-left: 8vw;
+}
+
+.login-form {
+  width: min(430px, 100%);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  row-gap: 4px;
+  column-gap: 4px;
+  font-size: 13px;
+  padding: 4px 8px;
+  padding-top: 4px;
+  padding-right: 8px;
+  padding-bottom: 4px;
+  padding-left: 8px;
+  background: #f3eef8;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: rgb(243, 238, 248);
+  color: #725982;
+  border-radius: 7px;
+  border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
+  border-bottom-right-radius: 7px;
+  border-bottom-left-radius: 7px;
+}
+.login-form h2 {
+  margin-top: 13px;
+  font-weight: 900;
+}
+
+.login-form h2 {
+  font-size: 35px;
+  margin-bottom: 8px;
+}
+
+.login-form p {
+  color: #91829d;
+  margin-bottom: 28px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.login-form .field {
+  margin-bottom: 17px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  row-gap: 7px;
+  column-gap: 7px;
+  min-width: 0;
+}
+.field label {
+  font-size: 15px;
+  color: #62556f;
+  font-weight: 800;
+}
+
+.login-form .field input {
+  height: 51px;
+}
+.field input,
+.field select,
+.field textarea,
+.field > output {
+  height: 44px;
+  width: 100%;
+  padding: 9px 13px;
+  padding-top: 9px;
+  padding-right: 13px;
+  padding-bottom: 9px;
+  padding-left: 13px;
+  background: #fff;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid #e3dce9;
+  border-top-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+  border-top-style: solid;
+  border-right-style: solid;
+  border-bottom-style: solid;
+  border-left-style: solid;
+  border-top-color: rgb(227, 220, 233);
+  border-right-color: rgb(227, 220, 233);
+  border-bottom-color: rgb(227, 220, 233);
+  border-left-color: rgb(227, 220, 233);
+  border-image-source: none;
+  border-image-slice: 100%;
+  border-image-width: 1;
+  border-image-outset: 0;
+  border-image-repeat: stretch;
+  border-radius: 9px;
+  border-top-left-radius: 9px;
+  border-top-right-radius: 9px;
+  border-bottom-right-radius: 9px;
+  border-bottom-left-radius: 9px;
+  outline: none;
+  outline-color: initial;
+  outline-style: none;
+  outline-width: initial;
+  color: #332744;
+  min-width: 0;
+}
+
+.remember-login {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  row-gap: 10px;
+  column-gap: 10px;
+  margin: 12px 0 18px;
+  margin-top: 12px;
+  margin-right: 0px;
+  margin-bottom: 18px;
+  margin-left: 0px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #43365e;
+  font-size: 14px;
+}
+.remember-login input {
+  width: 18px;
+  height: 18px;
+  accent-color: #4a3567;
+}
+
+.login-form .btn {
+  height: 49px;
+}
+.btn.primary {
+  background: var(--purple);
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: rgb(57, 38, 83);
+  color: #fff;
+  border-color: var(--purple);
+  border-top-color: rgb(57, 38, 83);
+  border-right-color: rgb(57, 38, 83);
+  border-bottom-color: rgb(57, 38, 83);
+  border-left-color: rgb(57, 38, 83);
+}
+.btn {
+  border: 1px solid transparent;
+  border-top-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+  border-top-style: solid;
+  border-right-style: solid;
+  border-bottom-style: solid;
+  border-left-style: solid;
+  border-top-color: transparent;
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+  border-left-color: transparent;
+  border-image-source: none;
+  border-image-slice: 100%;
+  border-image-width: 1;
+  border-image-outset: 0;
+  border-image-repeat: stretch;
+  background: white;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: white;
+  color: var(--text);
+  padding: 11px 18px;
+  padding-top: 11px;
+  padding-right: 18px;
+  padding-bottom: 11px;
+  padding-left: 18px;
+  border-radius: 10px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  row-gap: 8px;
+  column-gap: 8px;
+  line-height: 1.1;
+  font-weight: 800;
+  white-space: nowrap;
+  white-space-collapse: collapse;
+  text-wrap-mode: nowrap;
+  min-height: 43px;
+  transition: 0.15s;
+  transition-behavior: normal;
+  transition-duration: 0.15s;
+  transition-timing-function: ease;
+  transition-delay: 0s;
+  transition-property: all;
+}
+
+.w100 {
+  width: 100%;
+}
+button {
+  cursor: pointer;
+}
+
+.btn .icon {
+  width: 17px;
+  height: 17px;
+}
+
+.icon {
+  width: 19px;
+  height: 19px;
+  vertical-align: -4px;
+  display: inline-block;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+:not(svg) {
+  transform-origin: 0px 0px;
+}
+
+.login-form .login-note {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 13px;
+}
+
+.login-note {
+  margin-top: 30px;
+  color: #9d90a6;
+  font-size: 13px;
+}
+.link {
+  color: #513276;
+  font-weight: 800;
+}
+
+.icon {
+  width: 19px;
+  height: 19px;
+  vertical-align: -4px;
+  display: inline-block;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.toast-container {
+  position: fixed;
+  left: 24px;
+  bottom: 26px;
+  z-index: 130;
+  display: grid;
+  gap: 9px;
+  row-gap: 9px;
+  column-gap: 9px;
+}
+
+.signup-fields {
+  display: grid;
+  gap: 22px;
+  width: 100%;
+}
+
+.minimal-signup .signup-field {
+  display: grid;
+  width: 100%;
+  height: auto;
+  gap: 9px;
+  background: transparent;
+  border: none;
+}
+
+.minimal-signup .signup-field {
+  display: grid;
+  align-items: stretch;
+  width: 100%;
+  height: auto;
+  background: transparent;
+  border: none;
+  gap: 9px;
+}
+
+.signup-purpose {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  row-gap: 7px;
+  column-gap: 7px;
+  padding: 5px 11px;
+  padding-top: 5px;
+  padding-right: 11px;
+  padding-bottom: 5px;
+  padding-left: 11px;
+  background: #f4eff8;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: rgb(244, 239, 248);
+  color: #6a4d86;
+  border-radius: 30px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.15px;
+}
+.minimal-signup .signup-field > label {
+  font-size: 16px;
+  font-weight: 800;
+  color: #5d4c6d;
+}
+.minimal-signup .signup-input-wrap,
+.minimal-signup .signup-phone-wrap {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 58px;
+  background: #fff;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid #e2dce9;
+  border-top-width: 1px;
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+  border-top-style: solid;
+  border-right-style: solid;
+  border-bottom-style: solid;
+  border-left-style: solid;
+  border-top-color: rgb(226, 220, 233);
+  border-right-color: rgb(226, 220, 233);
+  border-bottom-color: rgb(226, 220, 233);
+  border-left-color: rgb(226, 220, 233);
+  border-image-source: none;
+  border-image-slice: 100%;
+  border-image-width: 1;
+  border-image-outset: 0;
+  border-image-repeat: stretch;
+  border-radius: 14px;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  border-bottom-right-radius: 14px;
+  border-bottom-left-radius: 14px;
+  transition:
+    border-color 0.18s,
+    box-shadow 0.18s,
+    background 0.18s;
+  transition-behavior: normal, normal, normal;
+  transition-duration: 0.18s, 0.18s, 0.18s;
+  transition-timing-function: ease, ease, ease;
+  transition-delay: 0s, 0s, 0s;
+  transition-property: border-color, box-shadow, background;
+  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+.minimal-signup .signup-input-wrap > .icon {
+  color: #9887a7;
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  margin-right: 18px;
+}
+.icon {
+  width: 19px;
+  height: 19px;
+  vertical-align: -4px;
+  display: inline-block;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.minimal-signup .signup-input-wrap input {
+  flex: 1;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  width: 100%;
+  padding: 0 13px 0 18px;
+  padding-top: 0px;
+  padding-right: 13px;
+  padding-bottom: 0px;
+  padding-left: 18px;
+}
+.minimal-signup .signup-input-wrap input,
+.minimal-signup .signup-phone-wrap > input {
+  border: 0 !important;
+  border-top-width: 0px !important;
+  border-right-width: 0px !important;
+  border-bottom-width: 0px !important;
+  border-left-width: 0px !important;
+  border-top-style: none !important;
+  border-right-style: none !important;
+  border-bottom-style: none !important;
+  border-left-style: none !important;
+  border-top-color: currentcolor !important;
+  border-right-color: currentcolor !important;
+  border-bottom-color: currentcolor !important;
+  border-left-color: currentcolor !important;
+  border-image-source: none !important;
+  border-image-slice: 100% !important;
+  border-image-width: 1 !important;
+  border-image-outset: 0 !important;
+  border-image-repeat: stretch !important;
+  background: transparent;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: transparent;
+  box-shadow: none !important;
+  outline: 0 !important;
+  outline-color: initial !important;
+  outline-style: initial !important;
+  outline-width: 0px !important;
+  min-width: 0;
+  height: 100%;
+  font-size: 17px;
+  font-weight: 600;
+  color: #322542;
+}
+
+.minimal-signup .signup-dial select {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 100%;
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  border-top-width: 0px;
+  border-right-width: 0px;
+  border-bottom-width: 0px;
+  border-left-width: 0px;
+  border-top-style: none;
+  border-right-style: none;
+  border-bottom-style: none;
+  border-left-style: none;
+  border-top-color: currentcolor;
+  border-right-color: currentcolor;
+  border-bottom-color: currentcolor;
+  border-left-color: currentcolor;
+  border-image-source: none;
+  border-image-slice: 100%;
+  border-image-width: 1;
+  border-image-outset: 0;
+  border-image-repeat: stretch;
+  box-shadow: none;
+  outline: 0;
+  outline-color: initial;
+  outline-style: initial;
+  outline-width: 0px;
+  background: transparent;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: transparent;
+  padding: 0 9px 0 20px;
+  padding-top: 0px;
+  padding-right: 9px;
+  padding-bottom: 0px;
+  padding-left: 20px;
+  direction: ltr;
+  text-align: left;
+  font-family: system-ui, "Segoe UI Emoji", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #392952;
+  cursor: pointer;
+}
+
+.minimal-signup .signup-chevron {
+  pointer-events: none;
+  color: #89739c;
+  position: absolute;
+  left: 7px;
+  top: 50%;
+  transform: translateY(-54%);
+  font-size: 21px;
+  line-height: 1;
+}
+
+.minimal-signup .signup-dial {
+  position: relative;
+  width: 119px;
+  min-width: 119px;
+  height: 100%;
+  border-left: 1px solid #eee8f1;
+  border-left-width: 1px;
+  border-left-style: solid;
+  border-left-color: rgb(238, 232, 241);
+  background: #fbf9fd;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: rgb(251, 249, 253);
+  display: flex;
+  align-items: center;
+  direction: ltr;
+}
+
+.minimal-signup .signup-input-wrap input[dir="ltr"] {
+  text-align: left;
+}
+.minimal-signup .signup-input-wrap input {
+  flex: 1;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0%;
+  width: 100%;
+  padding: 0 13px 0 18px;
+  padding-top: 0px;
+  padding-right: 13px;
+  padding-bottom: 0px;
+  padding-left: 18px;
+}
+
+.minimal-signup .signup-input-wrap input,
+.minimal-signup .signup-phone-wrap > input {
+  border: 0 !important;
+  border-top-width: 0px !important;
+  border-right-width: 0px !important;
+  border-bottom-width: 0px !important;
+  border-left-width: 0px !important;
+  border-top-style: none !important;
+  border-right-style: none !important;
+  border-bottom-style: none !important;
+  border-left-style: none !important;
+  border-top-color: currentcolor !important;
+  border-right-color: currentcolor !important;
+  border-bottom-color: currentcolor !important;
+  border-left-color: currentcolor !important;
+  border-image-source: none !important;
+  border-image-slice: 100% !important;
+  border-image-width: 1 !important;
+  border-image-outset: 0 !important;
+  border-image-repeat: stretch !important;
+  background: transparent;
+  background-image: initial;
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: transparent;
+  box-shadow: none !important;
+  outline: 0 !important;
+  outline-color: initial !important;
+  outline-style: initial !important;
+  outline-width: 0px !important;
+  min-width: 0;
+  height: 100%;
+  font-size: 17px;
+  font-weight: 600;
+  color: #322542;
+}
+.minimal-signup .signup-submit {
+  margin-top: 30px;
+  border: 0;
+  border-top-width: 0px;
+  border-right-width: 0px;
+  border-bottom-width: 0px;
+  border-left-width: 0px;
+  border-top-style: none;
+  border-right-style: none;
+  border-bottom-style: none;
+  border-left-style: none;
+  border-top-color: currentcolor;
+  border-right-color: currentcolor;
+  border-bottom-color: currentcolor;
+  border-left-color: currentcolor;
+  border-image-source: none;
+  border-image-slice: 100%;
+  border-image-width: 1;
+  border-image-outset: 0;
+  border-image-repeat: stretch;
+  width: 100%;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  row-gap: 12px;
+  column-gap: 12px;
+  background: linear-gradient(112deg, #38234f, #67457f);
+  background-image: linear-gradient(112deg, rgb(56, 35, 79), rgb(103, 69, 127));
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-attachment: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: initial;
+  color: white;
+  font-size: 19px;
+  font-weight: 900;
+  border-radius: 14px;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  border-bottom-right-radius: 14px;
+  border-bottom-left-radius: 14px;
+  box-shadow: 0 13px 23px #4b326329;
+  transition:
+    transform 0.18s,
+    box-shadow 0.18s,
+    filter 0.18s;
+  transition-behavior: normal, normal, normal;
+  transition-duration: 0.18s, 0.18s, 0.18s;
+  transition-timing-function: ease, ease, ease;
+  transition-delay: 0s, 0s, 0s;
+  transition-property: transform, box-shadow, filter;
+}
+/* Error Messages */
+
+.error-message {
+  display: block;
+  color: #dc3545;
+  font-size: 13px;
+  font-weight: 700;
+  min-height: 0;
+}
+
+.error-message:empty {
+  display: none;
+}
+
+.input-error {
+  border-color: #dc3545 !important;
+  box-shadow: 0 0 0 3px #dc35451a;
+}

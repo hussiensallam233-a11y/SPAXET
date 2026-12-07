@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sign up</title>
+    <meta name="theme-color" content="#392450" />
+
+    <meta
+      name="description"
+      content="SPAXET — حلول الأعمال والتفعيلات والاشتراكات"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zain:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../Css/login-css.css" />
+  </head>
+
+  <body data-page="login">
+    <div class="login-screen">
+      <section class="login-intro">
+        <a href="../../Landing.html" class="login-brand">
+          <img src="../Css/images/Logo.PNG" alt="SPAXET" />
+        </a>
+
+        <div class="login-intro-content">
+          <div class="login-mark"></div>
+
+          <h1>
+            منيو مطعمك
+            <br />
+
+            بشكل اجمل
+          </h1>
+
+          <p>منيو الكتروني بسيط يليق بمطعمك .</p>
+        </div>
+
+        <div class="login-copyright">© 2026 SPAXET</div>
+      </section>
+
+      <section class="login-form-wrap">
+        <div class="login-form simple-register">
+          <div class="signup-heading">
+            <span class="signup-purpose">منيو الكتروني </span>
+            <h2>سجل منيو مطعمك</h2>
+          </div>
+
+          <form
+            data-form="subscribe-public"
+            class="subscribe-form minimal-signup"
+            data-signup-type="erp"
+            novalidate
+          >
+            <input type="hidden" name="signupType" value="erp" />
+            <input type="hidden" name="systemId" value="" />
+            <input type="hidden" name="versionId" value="" />
+            <input type="hidden" name="planId" value="" />
+            <input type="hidden" name="dialCode" value="+20" />
+
+            <div class="signup-fields">
+              <!-- الاسم -->
+              <div class="signup-field">
+                <label for="signup-name">الاسم بالكامل</label>
+
+                <div class="signup-input-wrap">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="7" r="4"></circle>
+                    <path d="M4 21v-2a8 8 0 0 1 16 0v2"></path>
+                  </svg>
+
+                  <input
+                    class="ggg"
+                    id="signup-name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    maxlength="160"
+                    placeholder="اكتب اسمك بالكامل"
+                    required
+                  />
+                </div>
+                <small id="name-error" class="error-message"></small>
+              </div>
+
+              <!-- رقم الهاتف -->
+              <div class="signup-field">
+                <label for="signup-phone">رقم الجوال</label>
+
+                <div class="signup-phone-wrap">
+                  <div class="signup-dial">
+                    <select
+                      id="signup-country"
+                      name="country"
+                      aria-label="اختر الدولة ورمز الاتصال الدولي"
+                    >
+                      <option value="EG" selected>EG +20</option>
+                      <option value="SA">SA +966</option>
+                      <option value="AE">AE +971</option>
+                      <option value="KW">KW +965</option>
+                      <option value="QA">QA +974</option>
+                      <option value="BH">BH +973</option>
+                      <option value="OM">OM +968</option>
+                      <option value="JO">JO +962</option>
+                    </select>
+
+                    <span class="signup-chevron" aria-hidden="true"> ‹ </span>
+                  </div>
+
+                  <input
+                    id="signup-phone"
+                    name="phone"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel-national"
+                    dir="ltr"
+                    maxlength="16"
+                    placeholder="أدخل رقم هاتفك"
+                    required
+                    aria-label="رقم الهاتف"
+                  />
+                </div>
+
+                <small id="phone-error" class="error-message"></small>
+              </div>
+
+              <!-- البريد الإلكتروني -->
+              <div class="signup-field">
+                <label for="signup-email">البريد الإلكتروني</label>
+
+                <div class="signup-input-wrap">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                    <path d="m3 6 9 7 9-7"></path>
+                  </svg>
+
+                  <input
+                    id="signup-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    maxlength="254"
+                    placeholder="name@example.com"
+                    required
+                  />
+                </div>
+                <small id="email-error" class="error-message"></small>
+              </div>
+            </div>
+
+            <!-- زر الاشتراك -->
+            <button class="signup-submit" type="submit">
+              تسجيل المنيو الالكتروني
+
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 12H5m7-7-7 7 7 7"></path>
+              </svg>
+            </button>
+          </form>
+
+          <!-- روابط أسفل النموذج -->
+          <div class="login-note">
+            <a class="link" href="/index.html">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 12H5m7-7-7 7 7 7"></path>
+              </svg>
+              الرئيسية
+            </a>
+
+            <a class="link" href="CentralLogin.html"> تسجيل الدخول </a>
+          </div>
+        </div>
+      </section>
+
+      <div id="toasts" class="toast-container" aria-live="polite"></div>
+    </div>
+    <script src="../Css/Js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <meta name="theme-color" content="#392450" />
+
+    <meta
+      name="description"
+      content="SPAXET — حلول الأعمال والتفعيلات والاشتراكات"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zain:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../Css/login-css.css" />
+  </head>
+
+  <body data-page="login">
+    <div class="login-screen">
+      <section class="login-intro">
+        <a href="../../Landing.html" class="login-brand">
+          <img src="../Css/images/Logo.PNG" alt="SPAXET" />
+        </a>
+
+        <div class="login-intro-content">
+          <div class="login-mark"></div>
+
+          <h1>
+            أهلاً بيك في
+            <br />
+
+            SPAXET
+          </h1>
+
+          <p>إدارة أسهل لحساباتك ومبيعاتك ومخزونك.</p>
+
+          <div class="login-benefits">
+            <span>المبيعات</span>
+
+            <span>المبيعات</span>
+
+            <span>المخزون</span>
+
+            <span>المنيو الإلكتروني</span>
+          </div>
+        </div>
+
+        <div class="login-copyright">© 2026 SPAXET</div>
+      </section>
+      <section class="login-form-wrap">
+        <div class="login-form">
+          <span class="chip">أهلاً بيك في SPAXET</span>
+          <h2>تسجيل الدخول</h2>
+
+          <p>سجّل دخولك للوصول إلى حسابك على SPAXET.</p>
+
+          <form data-form="login" novalidate>
+            <div class="field">
+              <label for="f-email"
+                >البريد الإلكتروني أو رقم الجوال الدولي</label
+              >
+
+              <input
+                id="f-email"
+                name="email"
+                type="text"
+                value
+                autocomplete="username"
+                required
+              />
+            </div>
+            <small id="login-email-error" class="error-message"></small>
+            <div class="field">
+              <label for="f-password">كلمة المرور</label>
+
+              <input
+                id="f-password"
+                name="password"
+                type="password"
+                value
+                autocomplete="current-password"
+                required
+              />
+            </div>
+            <small id="login-password-error" class="error-message"></small>
+            <label class="remember-login" for="rememberMe">
+              <input
+                type="checkbox"
+                id="rememberMe"
+                name="rememberMe"
+                checked
+              />
+
+              <span>تذكرني</span>
+            </label>
+
+            <button class="btn primary w100" type="submit">
+              تسجيل الدخول
+
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 12H5m7-7-7 7 7 7"></path>
+              </svg>
+            </button>
+          </form>
+
+          <div class="login-note">
+            <a class="link" href="/index.html">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 12H5m7-7-7 7 7 7"></path>
+              </svg>
+
+              الرئيسيه
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="../Css/Js/script.js"></script>
+  </body>
+</html>
